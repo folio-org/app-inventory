@@ -1,16 +1,16 @@
 {
-  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005348",
+  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005352",
   "name" : "app-inventory",
-  "version" : "1.1.0-SNAPSHOT.100200000005348",
+  "version" : "1.1.0-SNAPSHOT.100200000005352",
   "description" : "Inventory Application",
   "modules" : [ {
+    "id" : "mod-inventory-22.1.0-SNAPSHOT.2479",
+    "name" : "mod-inventory",
+    "version" : "22.1.0-SNAPSHOT.2479"
+  }, {
     "id" : "mod-inventory-storage-31.0.0-SNAPSHOT.3054",
     "name" : "mod-inventory-storage",
     "version" : "31.0.0-SNAPSHOT.3054"
-  }, {
-    "id" : "mod-inventory-22.1.0-SNAPSHOT.2476",
-    "name" : "mod-inventory",
-    "version" : "22.1.0-SNAPSHOT.2476"
   }, {
     "id" : "mod-inventory-update-5.2.4-SNAPSHOT.2379",
     "name" : "mod-inventory-update",
@@ -55,7 +55,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-inventory-22.1.0-SNAPSHOT.2476",
+    "id" : "mod-inventory-22.1.0-SNAPSHOT.2479",
     "name" : "Inventory Module",
     "requires" : [ {
       "id" : "holdings-sources",
@@ -542,7 +542,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-inventory:22.1.0-SNAPSHOT.2476",
+      "dockerImage" : "folioci/mod-inventory:22.1.0-SNAPSHOT.2479",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
