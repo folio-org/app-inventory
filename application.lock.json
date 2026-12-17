@@ -1,16 +1,16 @@
 {
-  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005353",
+  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005357",
   "name" : "app-inventory",
-  "version" : "1.1.0-SNAPSHOT.100200000005353",
+  "version" : "1.1.0-SNAPSHOT.100200000005357",
   "description" : "Inventory Application",
   "modules" : [ {
-    "id" : "mod-inventory-storage-31.0.0-SNAPSHOT.3061",
-    "name" : "mod-inventory-storage",
-    "version" : "31.0.0-SNAPSHOT.3061"
-  }, {
     "id" : "mod-inventory-22.1.0-SNAPSHOT.2479",
     "name" : "mod-inventory",
     "version" : "22.1.0-SNAPSHOT.2479"
+  }, {
+    "id" : "mod-inventory-storage-31.0.0-SNAPSHOT.3061",
+    "name" : "mod-inventory-storage",
+    "version" : "31.0.0-SNAPSHOT.3061"
   }, {
     "id" : "mod-inventory-update-5.2.4-SNAPSHOT.2379",
     "name" : "mod-inventory-update",
@@ -21,9 +21,9 @@
     "version" : "2.4.0-SNAPSHOT.2166"
   } ],
   "uiModules" : [ {
-    "id" : "folio_inventory-14.1.1099000000002244",
+    "id" : "folio_inventory-14.1.1099000000002251",
     "name" : "folio_inventory",
-    "version" : "14.1.1099000000002244"
+    "version" : "14.1.1099000000002251"
   }, {
     "id" : "folio_inventory-import-4.1.2099000000000300",
     "name" : "folio_inventory-import",
@@ -3721,7 +3721,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_inventory-14.1.1099000000002244",
+    "id" : "folio_inventory-14.1.1099000000002251",
     "name" : "Inventory manager",
     "requires" : [ {
       "id" : "alternative-title-types",
