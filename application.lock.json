@@ -1,7 +1,7 @@
 {
-  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005368",
+  "id" : "app-inventory-1.1.0-SNAPSHOT.100200000005369",
   "name" : "app-inventory",
-  "version" : "1.1.0-SNAPSHOT.100200000005368",
+  "version" : "1.1.0-SNAPSHOT.100200000005369",
   "description" : "Inventory Application",
   "modules" : [ {
     "id" : "mod-inventory-22.1.0-SNAPSHOT.2479",
@@ -21,13 +21,9 @@
     "version" : "2.4.0-SNAPSHOT.2166"
   } ],
   "uiModules" : [ {
-    "id" : "folio_stripes-inventory-components-2.2.1099000000000069",
-    "name" : "folio_stripes-inventory-components",
-    "version" : "2.2.1099000000000069"
-  }, {
-    "id" : "folio_inventory-14.1.1099000000002269",
+    "id" : "folio_inventory-14.1.1099000000002274",
     "name" : "folio_inventory",
-    "version" : "14.1.1099000000002269"
+    "version" : "14.1.1099000000002274"
   }, {
     "id" : "folio_inventory-import-4.1.2099000000000300",
     "name" : "folio_inventory-import",
@@ -40,6 +36,10 @@
     "id" : "folio_plugin-find-instance-10.0.1099000000000208",
     "name" : "folio_plugin-find-instance",
     "version" : "10.0.1099000000000208"
+  }, {
+    "id" : "folio_stripes-inventory-components-2.2.1099000000000069",
+    "name" : "folio_stripes-inventory-components",
+    "version" : "2.2.1099000000000069"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-minimal",
@@ -3721,7 +3721,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_inventory-14.1.1099000000002269",
+    "id" : "folio_inventory-14.1.1099000000002274",
     "name" : "Inventory manager",
     "requires" : [ {
       "id" : "alternative-title-types",
